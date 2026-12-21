@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="studio_background">#101113</color>
+    <color name="studio_chrome">#141518</color>
+    <color name="pick_background">#211B2A</color>
+    <color name="lilac">#C4A0F5</color>
+</resources>
